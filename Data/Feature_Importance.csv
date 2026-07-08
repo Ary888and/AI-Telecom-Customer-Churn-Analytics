@@ -1,0 +1,16 @@
+Feature,Importance (abs coef),Direction
+tenure,1.337,Decreases Churn Risk
+TotalCharges,0.656,Increases Churn Risk
+MonthlyCharges,0.643,Decreases Churn Risk
+InternetService_Fiber optic,0.619,Increases Churn Risk
+Contract_Two year,0.616,Decreases Churn Risk
+Contract_One year,0.282,Decreases Churn Risk
+StreamingMovies_Yes,0.208,Increases Churn Risk
+StreamingTV_Yes,0.201,Increases Churn Risk
+MultipleLines_Yes,0.156,Increases Churn Risk
+PaymentMethod_Electronic check,0.154,Increases Churn Risk
+PaperlessBilling_Yes,0.154,Increases Churn Risk
+OnlineSecurity_Yes,0.131,Decreases Churn Risk
+TechSupport_Yes,0.112,Decreases Churn Risk
+SeniorCitizen,0.082,Increases Churn Risk
+OnlineBackup_No internet service,0.079,Decreases Churn Risk
