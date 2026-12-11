@@ -102,14 +102,19 @@ The submitted Power BI screenshots show five report views: **Executive Overview*
 
 ## Dashboard Screenshots
 
+The report screenshots below are already stored in the repository under `Images/`.
+
 ### Executive Overview
-![Executive Overview](docs/images/executive-overview.png)
+![Executive Overview](Images/Executive_Overview.png.png)
 
 ### Customer Segmentation
-![Customer Segmentation](docs/images/customer-segmentation.png)
+![Customer Segmentation](Images/Customer_Segmentation.png.png)
 
 ### Predictive Analytics
-![Predictive Analytics](docs/images/predictive-analytics.png)
+![Predictive Analytics](Images/Predictive_Analytics.png.png)
 
 ### Retention Strategy
-![Retention Strategy](docs/images/retention-strategy.png)
+![Retention Strategy](Images/Retention_Strategy.png.png)
+
+### Project Home
+![Project Home](Images/Home.png)
