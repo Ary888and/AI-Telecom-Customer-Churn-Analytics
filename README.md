@@ -51,20 +51,39 @@ The repository is the source of truth for the project files. Add or update this 
 - Review the data preparation and DAX documentation alongside the report.
 - Check dataset licensing and privacy requirements before redistributing source data.
 
-## Results and business insights
+## Dashboard preview and verified metrics
 
-Add verified findings from the completed report here. For each insight, include:
-- the metric and its definition;
-- the observed value or pattern;
-- the relevant segment or time period;
-- a screenshot or report page reference;
-- any assumptions or limitations.
+The submitted Power BI screenshots show five report views: **Executive Overview**, **Customer Segmentation**, **Predictive Analytics**, **Retention Strategy**, and a project overview page.
 
-**No performance metrics or quantified business outcomes are stated here until they are verified from the project's actual data and report.**
+### Executive overview
 
-## Screenshots
+| KPI | Value shown in the dashboard |
+|---|---:|
+| Total customers | 7,043 |
+| Churned customers | 1,869 |
+| Churn rate | 26.54% |
+| Active customers | 5,174 |
+| Monthly revenue | $456,116.60 |
+| Average monthly charge | $64.76 |
+| Revenue at risk | $141,465.30 |
 
-Add genuine screenshots of the Power BI report to `docs/images/` and embed them here. Do not use illustrative mockups as evidence of project results.
+### Findings visible in the report
+
+- **Contract:** Month-to-month customers are the largest churn segment in the contract comparison. Two-year contracts show very little churn in the displayed chart.
+- **Internet service:** Fiber-optic customers show the largest churn count among the internet-service groups in the displayed comparison.
+- **Payment method:** Electronic-check customers show a high churn count in the payment comparison.
+- **Customer segmentation:** The report compares churn across gender, senior-citizen status, partner status, dependents, and customer tenure.
+- **Risk and retention:** The predictive-analytics and retention views display churn-probability and risk-band fields, recommended retention actions, and a revenue-at-risk KPI.
+
+### Report pages
+
+1. **Executive Overview** — headline KPIs, contract churn, internet-service churn, and payment-method churn.
+2. **Customer Segmentation** — churn by gender, senior-citizen status, partner status, dependents, and tenure distribution.
+3. **Predictive Analytics** — risk-band distribution, churn probability, risk scores, and customer-level recommended actions.
+4. **Retention Strategy** — recommended retention actions, revenue at risk, and high-risk customer comparisons by contract and internet service.
+5. **Project Overview** — business objectives, tools, dataset size, and key business questions.
+
+> **Interpretation note:** Values above are transcribed from the supplied dashboard screenshots. The screenshots do not establish model-validation methodology, predictive accuracy, or causal impact of the recommended actions. Those claims should only be added when supported by the underlying model evaluation and analysis.
 
 ## Limitations and responsible use
 
