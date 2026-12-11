@@ -99,3 +99,17 @@ The submitted Power BI screenshots show five report views: **Executive Overview*
 ---
 
 *Built to communicate business questions clearly and support data-informed retention discussions.*
+
+## Dashboard Screenshots
+
+### Executive Overview
+![Executive Overview](docs/images/executive-overview.png)
+
+### Customer Segmentation
+![Customer Segmentation](docs/images/customer-segmentation.png)
+
+### Predictive Analytics
+![Predictive Analytics](docs/images/predictive-analytics.png)
+
+### Retention Strategy
+![Retention Strategy](docs/images/retention-strategy.png)
